@@ -1,0 +1,6 @@
+node_modules/
+*.part
+.DS_Store
+*.tgz
+__pycache__/
+*.pyc

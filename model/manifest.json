@@ -1,0 +1,22 @@
+{
+  "version": "v1-gelu-rope-int8",
+  "description": "English <-> Telugu (script) <-> Telugu (roman) translation, 34M-parameter transformer (10-layer encoder, 3-layer decoder, GELU, RoPE), int8 ONNX",
+  "tokenizer": "tokenizer/te_en_rom_24k_v2_nodigit.model (SentencePiece unigram, 24k)",
+  "files": [
+    {
+      "name": "encoder.onnx",
+      "bytes": 19429759,
+      "sha256": "876ffd9d9f6df94d2e602a8c0f4e3347d6ceb92bca8a2497db04531bfe873fa8"
+    },
+    {
+      "name": "decoder_step.onnx",
+      "bytes": 6704969,
+      "sha256": "38f8bf8ff159c24829c1e4bc5472a29fed31d0af47c86a8c0e9031d03c41b9c7"
+    },
+    {
+      "name": "embedding.int8.bin",
+      "bytes": 9216000,
+      "sha256": "44f50923b5514050a03776200807659a161121d5c991bd2d0b89e4a58e415353"
+    }
+  ]
+}
